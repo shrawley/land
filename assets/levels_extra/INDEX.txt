@@ -1,0 +1,39 @@
+31 levels that are not in the original LAND.SAV (play order inside each source). NUM_LEVELS = 11 + 31 = 42
+
+name       source                             C index (0-based) in level_data
+land1_01   LAND1.SAV play #1                  11
+land1_02   LAND1.SAV play #2                  12
+land1_03   LAND1.SAV play #3                  13
+land1_04   LAND1.SAV play #4                  14
+land1_05   LAND1.SAV play #5                  15
+land1_06   LAND1.SAV play #6                  16
+land1_07   LAND1.SAV play #7                  17
+land1_08   LAND1.SAV play #8                  18
+land1_09   LAND1.SAV play #9                  19
+land1_10   LAND1.SAV play #10                 20
+land1_11   LAND1.SAV play #11                 21
+land4_01   LAND4.SAV play #1                  22
+land4_02   LAND4.SAV play #2                  23
+land4_03   LAND4.SAV play #3                  24
+land4_04   LAND4.SAV play #4                  25
+land4_05   LAND4.SAV play #5                  26
+land4_06   LAND4.SAV play #6                  27
+land4_07   LAND4.SAV play #7                  28
+land4_08   LAND4.SAV play #8                  29
+land4_09   LAND4.SAV play #9                  30
+land4_10   LAND4.SAV play #10                 31
+land4_11   LAND4.SAV play #11                 32
+landsav_02 LAND.SAV (15360-byte build) play #2 33
+landsav_03 LAND.SAV (15360-byte build) play #3 34
+landsav_07 LAND.SAV (15360-byte build) play #7 35
+landsav_08 LAND.SAV (15360-byte build) play #8 36
+landsav_10 LAND.SAV (15360-byte build) play #10 37
+landsav_11 LAND.SAV (15360-byte build) play #11 38
+landsav_12 LAND.SAV (15360-byte build) play #12 39
+landsav_13 LAND.SAV (15360-byte build) play #13 40
+landsav_14 LAND.SAV (15360-byte build) play #14 41
+
+Not written because identical to a level above or to an original level: landsav_01, landsav_04, landsav_05, landsav_06, landsav_09, landsav_15
+Not written (not levels): LAND2.SAV (= original 11 levels + a half-played snapshot), LANDR.SAV (= original + LAND4 levels with column 0 overwritten),
+and the 12th "working copy" block in LAND1/LAND2/LAND4 (snapshot of a level in play).
+Edit: the four 0xF1 bytes in LAND1 play level 1 (top row, cols 15-16 and 30-31, the enemy entry gaps) are written as spaces.

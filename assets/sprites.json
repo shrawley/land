@@ -1,0 +1,513 @@
+[
+ {
+  "name": "tile_wall",
+  "addr": "0o37030",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_brick",
+  "addr": "0o42201",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_lava0",
+  "addr": "0o37050",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_lava1",
+  "addr": "0o37070",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_lava2",
+  "addr": "0o37110",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_lava3",
+  "addr": "0o37130",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_ladder_l",
+  "addr": "0o37310",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_ladder_r",
+  "addr": "0o37330",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_gold",
+  "addr": "0o42221",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_dirt",
+  "addr": "0o41541",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_regrow4",
+  "addr": "0o41641",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_regrow3",
+  "addr": "0o41621",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_regrow2",
+  "addr": "0o41601",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_regrow1",
+  "addr": "0o41561",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_door_l",
+  "addr": "0o41661",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "tile_door_r",
+  "addr": "0o41701",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "beam",
+  "addr": "0o41721",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "logo_brick",
+  "addr": "0o37350",
+  "w_bytes": 1,
+  "h": 10,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit0",
+  "addr": "0o36330",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit1",
+  "addr": "0o36350",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit2",
+  "addr": "0o36370",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit3",
+  "addr": "0o36410",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit4",
+  "addr": "0o36430",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit5",
+  "addr": "0o36450",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit6",
+  "addr": "0o36470",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit7",
+  "addr": "0o36510",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit8",
+  "addr": "0o36530",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "digit9",
+  "addr": "0o36550",
+  "w_bytes": 1,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "plr_stand",
+  "addr": "0o41101",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_idle1",
+  "addr": "0o41201",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_idle3",
+  "addr": "0o41141",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_climb0",
+  "addr": "0o40741",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_climb1",
+  "addr": "0o41041",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_left0",
+  "addr": "0o40141",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_left1",
+  "addr": "0o40041",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_left2",
+  "addr": "0o37741",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_left3",
+  "addr": "0o37641",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_left4",
+  "addr": "0o37541",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_right0",
+  "addr": "0o40641",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_right1",
+  "addr": "0o40541",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_right2",
+  "addr": "0o40441",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_right3",
+  "addr": "0o40341",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_right4",
+  "addr": "0o40241",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_digr0",
+  "addr": "0o41241",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_digr1",
+  "addr": "0o41301",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_digr2",
+  "addr": "0o41341",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_digl0",
+  "addr": "0o41401",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_digl1",
+  "addr": "0o41441",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "plr_digl2",
+  "addr": "0o41501",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_climb0",
+  "addr": "0o40701",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_climb1",
+  "addr": "0o41001",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_left0",
+  "addr": "0o40101",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_left1",
+  "addr": "0o40001",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_left2",
+  "addr": "0o37701",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_left3",
+  "addr": "0o37601",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_left4",
+  "addr": "0o37501",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_right0",
+  "addr": "0o40601",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_right1",
+  "addr": "0o40501",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_right2",
+  "addr": "0o40401",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_right3",
+  "addr": "0o40301",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "enm_right4",
+  "addr": "0o40201",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "overlay"
+ },
+ {
+  "name": "boom0",
+  "addr": "0o37150",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "boom1",
+  "addr": "0o37210",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "boom2",
+  "addr": "0o37250",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "txt_press",
+  "addr": "0o35550",
+  "w_bytes": 4,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "txt_key",
+  "addr": "0o35650",
+  "w_bytes": 4,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "txt_score",
+  "addr": "0o35750",
+  "w_bytes": 4,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "txt_colon",
+  "addr": "0o36050",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "txt_attem",
+  "addr": "0o36110",
+  "w_bytes": 4,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "txt_pts",
+  "addr": "0o36210",
+  "w_bytes": 5,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "txt_your",
+  "addr": "0o41741",
+  "w_bytes": 4,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "txt_rang",
+  "addr": "0o42041",
+  "w_bytes": 4,
+  "h": 16,
+  "mode": "opaque"
+ },
+ {
+  "name": "txt_e",
+  "addr": "0o42141",
+  "w_bytes": 2,
+  "h": 16,
+  "mode": "opaque"
+ }
+]

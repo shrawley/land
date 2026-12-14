@@ -1,0 +1,16 @@
+#()############  #############  ##################
+#[]      HH  H       HH                HH        #
+#[]MMMMMMMM  MMMMMMMMMMMMMMMMMMMMMM[]  MMMMMMMM[]#
+#[]         -    H           H     []          []#
+#  MM[]     -MMMMMMMMMMMMMMMMMMM   []          []#
+#      MM[]          HH         -  []          []#
+#  --    []     -MMMMMMMMMMMMMMM-  []        H []#
+#H         MM[]        HH          []  []MMMMMM[]#
+#MMMMMMMMMMMM[]MMMMMMMMMMMMMM      []  []  HH    #
+#  H         []            H       []-   MMMMMM[]#
+#HH      []MM[]    []MMMMMMMMMMMMMM            []#
+#  H []MM    []]H  []      []-                 []#
+#    []      MMMMMM  MMMMMM      HH          H []#
+#[]MM                         -MMMMMMMMMMMMMMMM  #
+#[]{|}~{|}~{|}~{|}~{|}~{|}~{|}~{|}~{|}~{|}~{|}~{|#
+##################################################
